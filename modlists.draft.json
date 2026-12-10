@@ -1,0 +1,40 @@
+[
+  {
+    "$type": "ModListMetadata, Wabbajack.Lib",
+    "title": "The Living Wasteland",
+    "description": "Fallout 4 VR where the Commonwealth talks back. A built-in Mantella lets you speak to anyone with your own voice: they hear you, remember you and act on what you say. Fly your own vertibird with a pilot who takes spoken orders, run settlements with Tales and Settlers of the Commonwealth, and play on Survival. FRIK full body, HD faces, True Storms, regenerated LOD. Built and tested over 650+ hours in VR for stability: install it as it is and change nothing. Needs Fallout 4 VR, Fallout 4 with all DLC, an OpenRouter account and a voice server.",
+    "author": "mandatoryfun-games",
+    "maintainers": [
+      "github/mandatoryfun-games"
+    ],
+    "game": "fallout4vr",
+    "tags": [
+      "VR",
+      "Survival",
+      "SFW",
+      "Steam",
+      "DLC Required"
+    ],
+    "nsfw": false,
+    "image_contains_title": true,
+    "force_down": false,
+    "links": {
+      "$type": "Links, Wabbajack.Lib",
+      "image": "",
+      "readme": "https://github.com/mandatoryfun-games/the-living-wasteland/blob/main/README.md",
+      "download": "",
+      "machineURL": "TheLivingWasteland",
+      "discordURL": "https://github.com/mandatoryfun-games/the-living-wasteland/issues"
+    },
+    "download_metadata": {
+      "$type": "DownloadMetadata, Wabbajack.Lib",
+      "Hash": "0gnedxWfDRY=",
+      "Size": 1837761274,
+      "NumberOfArchives": 306,
+      "SizeOfArchives": 181802916653,
+      "NumberOfInstalledFiles": 34215,
+      "SizeOfInstalledFiles": 196581672378
+    },
+    "version": "1.0.0"
+  }
+]

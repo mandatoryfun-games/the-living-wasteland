@@ -1,0 +1,27 @@
+/* what the demo adds to the server's own pages: the strip above the bar, the notice, the lists of the two pages
+   whose own are drawn by the server, and the front page */
+.demo-strip { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 20px; padding: 6px 16px; background: #86f09c;
+  color: #06100a; font: 600 18px/1.3 'Segoe UI', system-ui, sans-serif; text-align: left; }
+.demo-strip span { flex: 1 1 20em; }
+.demo-strip a, .gradio-container .demo-strip a { display: inline-flex; align-items: center; min-height: 44px;
+  color: #06100a !important; text-decoration: underline; }
+.demo-strip a:focus-visible { outline: 3px solid #06100a; outline-offset: 2px; }
+.gradio-container .demo-strip, .gradio-container .demo-strip * { color: #06100a !important; }
+#demo-note { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); z-index: 900; width: max-content;
+  max-width: min(44em, calc(100vw - 32px)); box-sizing: border-box; padding: 14px 20px; border: 2px solid #86f09c;
+  border-radius: 4px; background: #050a06; color: #f3fff5; font: 600 20px/1.35 'Segoe UI', system-ui, sans-serif; }
+#demo-note:empty { display: none; }
+.demo-list { position: absolute; z-index: 300; max-height: 320px; overflow: auto; box-sizing: border-box; margin: 2px 0 0;
+  padding: 4px; list-style: none; background: #050a06; border: 1px solid #62c481; border-radius: 3px; }
+.demo-list li { padding: 10px 12px; cursor: pointer; color: #d3f2d9; font: 400 20px/1.3 'Segoe UI', system-ui, sans-serif; }
+.demo-list li.on, .demo-list li:hover { background: #86f09c; color: #06100a; }
+.front .pages { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19em), 1fr)); gap: 14px;
+  margin: 0; padding: 0; list-style: none; }
+.front .pages li { margin: 0; max-width: none; display: flex; }
+.front .pages a { flex: 1; display: block; padding: 14px 18px; border: 1px solid var(--mt-line); border-radius: 4px;
+  background: var(--mt-card); color: var(--mt-text); text-decoration: none; }
+.front .pages a:hover { border-color: var(--mt-bright); }
+.front .pages a:focus-visible { outline: 3px solid var(--mt-focus); outline-offset: 2px; }
+.front .pages strong { display: block; margin-bottom: 2px; color: var(--mt-heading); }
+.front .go { display: flex; flex-wrap: wrap; gap: 12px; margin: 0 0 1em; }
+@media (max-width: 600px) { main button, main a.button { max-width: 100%; white-space: normal; } }
