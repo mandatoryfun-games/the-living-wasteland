@@ -49,12 +49,18 @@ PC on your network if you have one: the game then keeps the whole graphics card,
 played and tested. On the PC you play on, it needs about 4-5 GB of graphics memory free while you play. The
 steps below are done on whichever PC runs it.
 
-1. Download https://github.com/mandatoryfun-games/OmniSkyrim (Code > Download ZIP) and unpack it to a folder of its own.
-   It needs Python 3.10 or newer.
-2. Run `start.bat` there once. It sets itself up and downloads its model (2-3 GB); wait for
+1. Install Python 3.12.10 from https://www.python.org/ftp/python/3.12.10/python-3.12.10-amd64.exe and tick **Add
+   python.exe to PATH** on its first page. Not the newest Python: the voice server does not install on 3.14 or later.
+   (Mantella's server brings its own Python; this one is only for the voice server.)
+2. Download https://github.com/mandatoryfun-games/OmniSkyrim (Code > Download ZIP) and unpack it to a folder of its own.
+3. Run `start.bat` there once. It sets itself up and downloads its model (2-3 GB); wait for
    `Server starting on http://0.0.0.0:7860`, then close the window.
-3. On Mantella's Setup page, the voice server's address is `http://localhost:7860` on the same PC, or
+4. On Mantella's Setup page, the voice server's address is `http://localhost:7860` on the same PC, or
    `http://<that PC's address>:7860` on another one.
+
+If `start.bat` says it finds no matching version of torch, it used another Python on that PC. Open a new command
+window, type `python --version`, and when it says 3.12, delete the `venv` folder in the voice server's folder and run
+`start.bat` again.
 
 Before you play, start it with `start_omnivoice.bat`, like the Mantella server. If it ever stops, it starts
 again by itself within seconds. To stop it for good, run `stop_omnivoice.bat`.
