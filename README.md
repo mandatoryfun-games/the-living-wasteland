@@ -12,6 +12,7 @@ changed list is a different list, and it can't be supported. The one thing you m
 (see [Survival](#built-for-survival)).
 
 - **Look through it first: [live demo](https://mandatoryfun-games.github.io/the-living-wasteland/)** - the list's own pages over a made-up playthrough
+- Download: [Nexus Mods](https://www.nexusmods.com/fallout4/mods/112415), or the same file [here on GitHub](https://github.com/mandatoryfun-games/the-living-wasteland/releases/latest)
 - Install: [install guide](install_guide.md)
 - Talking to people: the [Mantella guide](mantella_guide.md)
 - What changed: [changelog](CHANGELOG.md)
@@ -59,7 +60,7 @@ haptics plugin does nothing on them.
 
 The short version - the [install guide](install_guide.md) has every step:
 
-1. Download the list's file from its Nexus page, open it in Wabbajack, point it at an empty folder outside Program Files (not inside
+1. Download the list's file from its [Nexus page](https://www.nexusmods.com/fallout4/mods/112415), open it in Wabbajack, point it at an empty folder outside Program Files (not inside
    either game's folder), and let it run.
 2. Start `ModOrganizer.exe` in that folder once, then close it.
 3. Run `mods\MantellaServer\setup.bat` once and work through the Setup page it opens.

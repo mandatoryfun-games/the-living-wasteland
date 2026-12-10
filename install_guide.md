@@ -15,9 +15,10 @@ Most of the time goes into downloading 184 GB, so how long it takes depends on y
 ## Install the list
 
 1. Download Wabbajack from https://www.wabbajack.org and put it in its own folder, for example `C:\Wabbajack`.
-2. On this list's Nexus page, open Files and choose **Manual download**. You get one file, `The Living
-   Wasteland.wabbajack` (about 1.8 GB). If it comes zipped, unpack it. Put it anywhere; it is not a mod, so do not
-   add it to a mod manager.
+2. On this list's [Nexus page](https://www.nexusmods.com/fallout4/mods/112415), open Files and choose **Manual download**, then unzip it.
+   You get one file, `The Living Wasteland.wabbajack` (about 1.8 GB). The same file is also on
+   [GitHub](https://github.com/mandatoryfun-games/the-living-wasteland/releases/latest), without the zip. Put it anywhere; it is not a
+   mod, so do not add it to a mod manager.
 3. Start Wabbajack, log in to Nexus Mods when it asks, choose to install from a file on your PC ("Install From
    Disk" or "Install from file", depending on the version) and pick that file.
 4. Install location: a new, empty folder such as `D:\Games\LivingWasteland`. Not inside Program Files, not in
@@ -107,7 +108,7 @@ character or start a new game, close and restart the Mantella server first.
 
 ## Updating
 
-Download the new version's file from the Nexus page and install it with Wabbajack into the same folders as before: it
+Download the new version's file from the [Nexus page](https://www.nexusmods.com/fallout4/mods/112415) and install it with Wabbajack into the same folders as before: it
 updates the list in place. Your saves, your Mantella settings, key, memories and conversation
 histories are in `Documents\My Games` and stay as they are. Mantella's own Python (in
 `AppData\Local\Mantella`) stays too: you do not run `setup.bat` again. When an update changes what the server
