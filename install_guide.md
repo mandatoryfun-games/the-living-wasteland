@@ -6,7 +6,8 @@ Most of the time goes into downloading 184 GB, so how long it takes depends on y
 
 1. Own Fallout 4 VR and Fallout 4 on Steam. Install both and start each once from Steam, so Steam finishes their
    setup. Fallout 4 needs all six DLC installed.
-2. Let Steam update both games. The list needs Fallout 4 VR 1.2.72 and Fallout 4 1.11.240.
+2. Let Steam update both games. The list needs Fallout 4 VR 1.2.72 and Fallout 4 1.11.240, both in **English**
+   (in Steam: right-click the game > Properties > Language). The installer takes the English voice files.
 3. Have 385 GB free on one SSD.
 4. Make an account at https://openrouter.ai, add credit, and make a key at https://openrouter.ai/keys. Keep the
    key private - it spends your credit.
