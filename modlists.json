@@ -5,7 +5,7 @@
     "description": "Fallout 4 VR where the Commonwealth talks back. A built-in Mantella lets you speak to anyone with your own voice: they hear you, remember you and act on what you say. Fly your own vertibird with a pilot who takes spoken orders, run settlements with Tales and Settlers of the Commonwealth, and play on Survival. FRIK full body, HD faces, True Storms, regenerated LOD. Built and tested over 650+ hours in VR for stability: install it as it is and change nothing. Needs Fallout 4 VR, Fallout 4 with all DLC, an OpenRouter account and a voice server.",
     "author": "mandatoryfun-games",
     "maintainers": [
-      "github/mandatoryfun-games"
+      "github/natyoung"
     ],
     "game": "fallout4vr",
     "tags": [
@@ -20,20 +20,21 @@
     "force_down": false,
     "links": {
       "$type": "Links, Wabbajack.Lib",
-      "image": "",
+      "image": "https://raw.githubusercontent.com/mandatoryfun-games/the-living-wasteland/main/images/gallery.jpg",
       "readme": "https://github.com/mandatoryfun-games/the-living-wasteland/blob/main/README.md",
-      "download": "",
+      "download": "https://authored-files.wabbajack.org/The%20Living%20Wasteland.wabbajack_e474a7a4-b260-4ec3-a972-46e3c5423a32",
       "machineURL": "TheLivingWasteland",
       "discordURL": "https://github.com/mandatoryfun-games/the-living-wasteland/issues"
     },
     "download_metadata": {
       "$type": "DownloadMetadata, Wabbajack.Lib",
-      "Hash": "0gnedxWfDRY=",
-      "Size": 1837761274,
+      "Hash": "z0CEQ/P01vU=",
+      "Size": 1836618985,
       "NumberOfArchives": 306,
       "SizeOfArchives": 181802916653,
-      "NumberOfInstalledFiles": 34215,
-      "SizeOfInstalledFiles": 196581672378
+      "NumberOfInstalledFiles": 34208,
+      "SizeOfInstalledFiles": 196580366397,
+      "TotalSize": 378383283050
     },
     "version": "1.0.0"
   }
